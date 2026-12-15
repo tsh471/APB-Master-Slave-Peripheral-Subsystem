@@ -1,0 +1,426 @@
+$date
+	Sun Dec 13 23:20:01 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module apb_subsystem_tb $end
+$var wire 1 ! req_ready $end
+$var wire 32 " read_data [31:0] $end
+$var wire 1 # error $end
+$var wire 1 $ done $end
+$var reg 1 % PCLK $end
+$var reg 1 & PRESETn $end
+$var reg 32 ' req_addr [31:0] $end
+$var reg 1 ( req_valid $end
+$var reg 32 ) req_wdata [31:0] $end
+$var reg 1 * req_write $end
+$scope module dut $end
+$var wire 1 % PCLK $end
+$var wire 1 + PREADY $end
+$var wire 1 & PRESETn $end
+$var wire 32 , req_addr [31:0] $end
+$var wire 1 ( req_valid $end
+$var wire 32 - req_wdata [31:0] $end
+$var wire 1 * req_write $end
+$var wire 1 ! req_ready $end
+$var wire 32 . read_data [31:0] $end
+$var wire 1 # error $end
+$var wire 1 $ done $end
+$var wire 1 / PWRITE $end
+$var wire 32 0 PWDATA [31:0] $end
+$var wire 1 1 PSLVERR $end
+$var wire 1 2 PSEL $end
+$var wire 32 3 PRDATA [31:0] $end
+$var wire 1 4 PENABLE $end
+$var wire 32 5 PADDR [31:0] $end
+$var parameter 32 6 ADDR_WIDTH $end
+$var parameter 32 7 DATA_WIDTH $end
+$scope module u_master $end
+$var wire 1 % PCLK $end
+$var wire 1 + PREADY $end
+$var wire 1 & PRESETn $end
+$var wire 32 8 req_addr [31:0] $end
+$var wire 1 ( req_valid $end
+$var wire 32 9 req_wdata [31:0] $end
+$var wire 1 * req_write $end
+$var wire 1 1 PSLVERR $end
+$var wire 32 : PRDATA [31:0] $end
+$var parameter 32 ; ADDR_WIDTH $end
+$var parameter 32 < DATA_WIDTH $end
+$var reg 32 = PADDR [31:0] $end
+$var reg 1 4 PENABLE $end
+$var reg 1 2 PSEL $end
+$var reg 32 > PWDATA [31:0] $end
+$var reg 1 / PWRITE $end
+$var reg 32 ? addr_reg [31:0] $end
+$var reg 1 $ done $end
+$var reg 1 # error $end
+$var reg 2 @ next_state [1:0] $end
+$var reg 32 A read_data [31:0] $end
+$var reg 1 ! req_ready $end
+$var reg 2 B state [1:0] $end
+$var reg 32 C wdata_reg [31:0] $end
+$var reg 1 D write_reg $end
+$upscope $end
+$scope module u_slave $end
+$var wire 32 E PADDR [31:0] $end
+$var wire 1 % PCLK $end
+$var wire 1 4 PENABLE $end
+$var wire 1 + PREADY $end
+$var wire 1 & PRESETn $end
+$var wire 1 2 PSEL $end
+$var wire 32 F PWDATA [31:0] $end
+$var wire 1 / PWRITE $end
+$var parameter 32 G ADDR_WIDTH $end
+$var parameter 32 H DATA_WIDTH $end
+$var reg 32 I PRDATA [31:0] $end
+$var reg 1 1 PSLVERR $end
+$var reg 32 J reg0 [31:0] $end
+$var reg 32 K reg1 [31:0] $end
+$var reg 32 L reg2 [31:0] $end
+$var reg 32 M reg3 [31:0] $end
+$upscope $end
+$upscope $end
+$scope task send_request $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b100000 H
+b100000 G
+b100000 <
+b100000 ;
+b100000 7
+b100000 6
+$end
+#0
+$dumpvars
+b0 M
+b0 L
+b0 K
+b0 J
+b0 I
+b0 F
+b0 E
+0D
+b0 C
+b0 B
+b0 A
+b0 @
+b0 ?
+b0 >
+b0 =
+b0 :
+b0 9
+b0 8
+b0 5
+04
+b0 3
+02
+01
+b0 0
+0/
+b0 .
+b0 -
+b0 ,
+1+
+0*
+b0 )
+0(
+b0 '
+0&
+0%
+0$
+0#
+b0 "
+1!
+$end
+#5000
+1%
+#10000
+0%
+#15000
+1%
+#20000
+1&
+0%
+#25000
+1%
+#30000
+b1 @
+1(
+b10010001101000101011001111000 )
+b10010001101000101011001111000 -
+b10010001101000101011001111000 9
+1*
+0%
+#35000
+b10010001101000101011001111000 0
+b10010001101000101011001111000 >
+b10010001101000101011001111000 F
+1/
+12
+0!
+b10 @
+1D
+b10010001101000101011001111000 C
+b1 B
+1%
+#40000
+b10 @
+0(
+0%
+#45000
+14
+b0 @
+b10 B
+1%
+#50000
+0%
+#55000
+04
+02
+1!
+b0 3
+b0 :
+b0 I
+1$
+b0 B
+b10010001101000101011001111000 J
+1%
+#60000
+0%
+#65000
+0$
+1%
+#70000
+0%
+#75000
+1%
+#80000
+b1 @
+1(
+b0 )
+b0 -
+b0 9
+0*
+0%
+#85000
+b0 0
+b0 >
+b0 F
+0/
+12
+0!
+b10 @
+0D
+b0 C
+b1 B
+1%
+#90000
+b10 @
+0(
+0%
+#95000
+b10010001101000101011001111000 3
+b10010001101000101011001111000 :
+b10010001101000101011001111000 I
+14
+b0 @
+b10 B
+1%
+#100000
+0%
+#105000
+b0 3
+b0 :
+b0 I
+04
+02
+1!
+b10010001101000101011001111000 "
+b10010001101000101011001111000 .
+b10010001101000101011001111000 A
+1$
+b0 B
+1%
+#110000
+0%
+#115000
+0$
+1%
+#120000
+0%
+#125000
+1%
+#130000
+b1 @
+1(
+b10101010101110111100110011011101 )
+b10101010101110111100110011011101 -
+b10101010101110111100110011011101 9
+b100 '
+b100 ,
+b100 8
+1*
+0%
+#135000
+b10101010101110111100110011011101 0
+b10101010101110111100110011011101 >
+b10101010101110111100110011011101 F
+1/
+b100 5
+b100 =
+b100 E
+12
+0!
+b10 @
+1D
+b10101010101110111100110011011101 C
+b100 ?
+b1 B
+1%
+#140000
+b10 @
+0(
+0%
+#145000
+14
+b0 @
+b10 B
+1%
+#150000
+0%
+#155000
+04
+02
+1!
+b0 3
+b0 :
+b0 I
+1$
+b0 B
+b10101010101110111100110011011101 K
+1%
+#160000
+0%
+#165000
+0$
+1%
+#170000
+0%
+#175000
+1%
+#180000
+b1 @
+1(
+b0 )
+b0 -
+b0 9
+0*
+0%
+#185000
+b0 0
+b0 >
+b0 F
+0/
+12
+0!
+b10 @
+0D
+b0 C
+b1 B
+1%
+#190000
+b10 @
+0(
+0%
+#195000
+b10101010101110111100110011011101 3
+b10101010101110111100110011011101 :
+b10101010101110111100110011011101 I
+14
+b0 @
+b10 B
+1%
+#200000
+0%
+#205000
+b0 3
+b0 :
+b0 I
+04
+02
+1!
+b10101010101110111100110011011101 "
+b10101010101110111100110011011101 .
+b10101010101110111100110011011101 A
+1$
+b0 B
+1%
+#210000
+0%
+#215000
+0$
+1%
+#220000
+0%
+#225000
+1%
+#230000
+b1 @
+1(
+b10000 '
+b10000 ,
+b10000 8
+0%
+#235000
+b10000 5
+b10000 =
+b10000 E
+12
+0!
+b10 @
+b10000 ?
+b1 B
+1%
+#240000
+b10 @
+0(
+0%
+#245000
+11
+14
+b0 @
+b10 B
+1%
+#250000
+0%
+#255000
+01
+04
+02
+1!
+b0 "
+b0 .
+b0 A
+1#
+1$
+b0 B
+1%
+#260000
+0%
+#265000
+0$
+1%
+#270000
+0%
+#275000
+1%
+#280000
+0%

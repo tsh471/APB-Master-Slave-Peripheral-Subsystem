@@ -1,0 +1,304 @@
+$date
+	Sun Dec 13 23:20:01 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module apb_master_tb $end
+$var wire 1 ! req_ready $end
+$var wire 32 " read_data [31:0] $end
+$var wire 1 # error $end
+$var wire 1 $ done $end
+$var wire 1 % PWRITE $end
+$var wire 32 & PWDATA [31:0] $end
+$var wire 1 ' PSEL $end
+$var wire 1 ( PENABLE $end
+$var wire 32 ) PADDR [31:0] $end
+$var parameter 32 * ADDR_WIDTH $end
+$var parameter 32 + DATA_WIDTH $end
+$var reg 1 , PCLK $end
+$var reg 32 - PRDATA [31:0] $end
+$var reg 1 . PREADY $end
+$var reg 1 / PRESETn $end
+$var reg 1 0 PSLVERR $end
+$var reg 32 1 req_addr [31:0] $end
+$var reg 1 2 req_valid $end
+$var reg 32 3 req_wdata [31:0] $end
+$var reg 1 4 req_write $end
+$scope module dut $end
+$var wire 1 , PCLK $end
+$var wire 32 5 PRDATA [31:0] $end
+$var wire 1 . PREADY $end
+$var wire 1 / PRESETn $end
+$var wire 1 0 PSLVERR $end
+$var wire 32 6 req_addr [31:0] $end
+$var wire 1 2 req_valid $end
+$var wire 32 7 req_wdata [31:0] $end
+$var wire 1 4 req_write $end
+$var parameter 32 8 ADDR_WIDTH $end
+$var parameter 32 9 DATA_WIDTH $end
+$var reg 32 : PADDR [31:0] $end
+$var reg 1 ( PENABLE $end
+$var reg 1 ' PSEL $end
+$var reg 32 ; PWDATA [31:0] $end
+$var reg 1 % PWRITE $end
+$var reg 32 < addr_reg [31:0] $end
+$var reg 1 $ done $end
+$var reg 1 # error $end
+$var reg 2 = next_state [1:0] $end
+$var reg 32 > read_data [31:0] $end
+$var reg 1 ! req_ready $end
+$var reg 2 ? state [1:0] $end
+$var reg 32 @ wdata_reg [31:0] $end
+$var reg 1 A write_reg $end
+$upscope $end
+$scope task send_request $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b100000 9
+b100000 8
+b100000 +
+b100000 *
+$end
+#0
+$dumpvars
+0A
+b0 @
+b0 ?
+b0 >
+b0 =
+b0 <
+b0 ;
+b0 :
+b0 7
+b0 6
+b0 5
+04
+b0 3
+02
+b0 1
+00
+0/
+1.
+b0 -
+0,
+b0 )
+0(
+0'
+b0 &
+0%
+0$
+0#
+b0 "
+1!
+$end
+#5000
+1,
+#10000
+0,
+#15000
+1,
+#20000
+1/
+0,
+#25000
+1,
+#30000
+b1 =
+12
+b10010001101000101011001111000 3
+b10010001101000101011001111000 7
+b10000 1
+b10000 6
+14
+0,
+#35000
+b10010001101000101011001111000 &
+b10010001101000101011001111000 ;
+1%
+b10000 )
+b10000 :
+1'
+0!
+b10 =
+1A
+b10010001101000101011001111000 @
+b10000 <
+b1 ?
+1,
+#36000
+b10 =
+02
+#40000
+0,
+#45000
+1(
+b0 =
+b10 ?
+1,
+#50000
+0,
+#55000
+0(
+0'
+1!
+1$
+b0 ?
+1,
+#56000
+b10101011110011011110111100010010 -
+b10101011110011011110111100010010 5
+#60000
+b1 =
+12
+b0 3
+b0 7
+b100000 1
+b100000 6
+04
+0,
+#65000
+b0 &
+b0 ;
+0%
+b100000 )
+b100000 :
+1'
+0!
+b10 =
+0$
+0A
+b0 @
+b100000 <
+b1 ?
+1,
+#66000
+b10 =
+02
+#70000
+0,
+#75000
+1(
+b0 =
+b10 ?
+1,
+#80000
+0,
+#85000
+0(
+0'
+1!
+b10101011110011011110111100010010 "
+b10101011110011011110111100010010 >
+1$
+b0 ?
+1,
+#86000
+0.
+#90000
+b1 =
+12
+b1010101010101011010101010101010 3
+b1010101010101011010101010101010 7
+b110000 1
+b110000 6
+14
+0,
+#95000
+b1010101010101011010101010101010 &
+b1010101010101011010101010101010 ;
+1%
+b110000 )
+b110000 :
+1'
+0!
+b10 =
+0$
+1A
+b1010101010101011010101010101010 @
+b110000 <
+b1 ?
+1,
+#96000
+b10 =
+02
+#100000
+0,
+#105000
+1(
+b10 ?
+1,
+#110000
+0,
+#115000
+1,
+#120000
+0,
+#125000
+1,
+#130000
+b0 =
+1.
+0,
+#135000
+0(
+0'
+1!
+1$
+b0 ?
+1,
+#136000
+10
+#140000
+b1 =
+12
+b10101010 3
+b10101010 7
+b1000000 1
+b1000000 6
+0,
+#145000
+b10101010 &
+b10101010 ;
+b1000000 )
+b1000000 :
+1'
+0!
+b10 =
+0$
+b10101010 @
+b1000000 <
+b1 ?
+1,
+#146000
+b10 =
+02
+#150000
+0,
+#155000
+1(
+b0 =
+b10 ?
+1,
+#160000
+0,
+#165000
+0(
+0'
+1!
+1#
+1$
+b0 ?
+1,
+#170000
+0,
+#175000
+0$
+1,
+#176000

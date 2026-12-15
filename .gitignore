@@ -1,0 +1,10 @@
+*.vvp
+*.out
+*.log
+*.tmp
+*~
+.DS_Store
+*.swp
+
+# Generated simulation outputs
+/simulation/*
