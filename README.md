@@ -94,9 +94,7 @@ KLayout was used to inspect the final GDSII layout.
 
 Note: Power is a preliminary tool estimate, not a silicon measurement.
 
-## Author
+## Project Information
 
-Tanisha
-JSS Academy of Technical Education, Noida
 Domain: VLSI Design
-
+Technology: Sky130HD
